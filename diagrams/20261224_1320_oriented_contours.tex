@@ -1,0 +1,40 @@
+\documentclass[11pt,border=7pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,tikz}
+\usetikzlibrary{arrows.meta,calc}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,font=\small,
+   edge/.style={line width=1pt,draw=blue!60!black},
+   outside/.style={draw=black!70,densely dashed,thick},
+   loop/.style={line width=1pt,draw=red!65!black}]
+\foreach \offset/\labeltext in {0/{(a) Before attachment},7.45/{(b) After attachment}}{
+\begin{scope}[shift={(\offset,0)}]
+ \fill[blue!6] (0,0) rectangle (6.5,4.15);
+ \fill[black!9] (1.65,0) rectangle (6.5,4.15);
+ \node[anchor=west,font=\small\bfseries] at (0,4.6) {\labeltext};
+ \draw[outside] (1.65,0)--(6.5,0)--(6.5,4.15)--(1.65,4.15);
+ \draw[->,thick] (4,0)--(4.6,0);
+ \draw[->,thick] (6.5,1.8)--(6.5,2.36);
+ \draw[->,thick] (4.6,4.15)--(4,4.15);
+ \node at (5.78,2.07) {$C_{\rm ext}$};
+ \node at (4.65,3.35) {$H$};
+ \node[align=center,text=blue!50!black] at (.8,2.1) {Coulomb\\phase};
+ \node[text=blue!60!black] at (1.27,3.55) {$\Gamma$};
+ \ifdim\offset pt=0pt
+   \draw[edge] (1.65,0)--(1.65,4.15);
+   \draw[loop] (3.2,2.075) circle (1.02);
+   \draw[loop,->] (4.22,2.075) arc (0:36:1.02);
+   \node[text=red!65!black] at (3.19,2.075) {$\gamma$};
+ \else
+   \path[fill=blue!6] (1.65,1.4) .. controls (1.68,2.03) and (2.22,1.05) .. (3.2,1.055)
+    arc (-90:90:1.02) .. controls (2.22,3.1) and (1.68,2.12) .. (1.65,2.75)--cycle;
+   \draw[edge] (1.65,0)--(1.65,1.4) .. controls (1.68,2.03) and (2.22,1.05) .. (3.2,1.055)
+    arc (-90:90:1.02) .. controls (2.22,3.1) and (1.68,2.12) .. (1.65,2.75)--(1.65,4.15);
+   \draw[edge,->] (4.22,2.075) arc (0:36:1.02);
+ \fi
+ \draw[edge,->] (1.65,.42)--(1.65,1.0);
+ \draw[edge,->] (1.65,3.05)--(1.65,3.66);
+ \fill (1.65,0) circle (1.7pt) (1.65,4.15) circle (1.7pt);
+\end{scope}}
+\end{tikzpicture}
+\end{document}

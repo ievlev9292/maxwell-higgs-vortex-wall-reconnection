@@ -1,0 +1,81 @@
+% Wall-frame section of the incoming half-height surface at t'=0.
+% Compile with pdflatex.  All lengths in this drawing share one scale.
+\documentclass[tikz,border=6pt,11pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{Ink}{HTML}{192E41}
+\definecolor{Wall}{HTML}{145C80}
+\definecolor{CPhase}{HTML}{DFEFF7}
+\definecolor{HPhase}{HTML}{FCF8EE}
+\definecolor{HLabel}{HTML}{775B26}
+\definecolor{Motion}{HTML}{AD3C20}
+\definecolor{Guide}{HTML}{6E8594}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm,draw=Ink,text=Ink,font=\normalsize,
+  line cap=round,line join=round,
+  axis/.style={line width=.52pt,-{Stealth[length=5.0pt,width=4pt]}},
+  surface/.style={draw=Wall,line width=1.28pt},
+  dim/.style={line width=.62pt,{Stealth[length=4.7pt,width=3.6pt]}-{Stealth[length=4.7pt,width=3.6pt]}},
+  radial/.style={line width=.64pt,-{Stealth[length=4.7pt,width=3.6pt]}},
+  extension/.style={draw=Guide,line width=.43pt},
+  construction/.style={draw=Guide,dash pattern=on 2.4pt off 2.4pt,line width=.55pt},
+  phase/.style={font=\normalsize\bfseries,align=center},
+  point dot/.style={circle,fill=Ink,draw=none,inner sep=0pt,minimum size=4pt}]
+% Illustration, not a numerical snapshot. C=(hp,0), x-axis semiaxis a.
+\def\RR{2.85}
+\def\hp{7.48}
+\def\speed{0.7}
+\def\slice{0.68}
+\pgfmathsetmacro{\aaV}{\RR*sqrt(1-\speed*\speed)}
+\pgfmathsetmacro{\dpV}{\hp-\aaV}
+\pgfmathsetmacro{\zzV}{\slice*\RR}
+\pgfmathsetmacro{\xrim}{\hp-\aaV*sqrt(1-\slice*\slice)}
+\coordinate (O) at (0,0);
+\coordinate (C) at (\hp,0);
+\coordinate (N) at (\dpV,0);
+\coordinate (P) at (2.15,\zzV);
+\coordinate (F) at (\xrim,\zzV);
+\coordinate (T) at (\hp,\RR);
+\coordinate (E) at ({\hp+\aaV},0);
+% The magnetic core and the left half-plane are in the same phase.
+\fill[CPhase] (-2.90,-3.22) rectangle (0,3.22);
+\fill[HPhase] (0,-3.22) rectangle (10.72,3.22);
+\path[surface,fill=CPhase] (C) ellipse [x radius=\aaV cm,y radius=\RR cm];
+\draw[surface] (0,-3.22)--(0,3.22);
+\draw[axis] (0,3.22)--(0,3.71) node[above] {$z$};
+\draw[axis] (E)--(11.14,0) node[right] {$x'$};
+\draw[draw=Ink,line width=.52pt] (-.32,0)--(O);
+% Generic point, coordinate projections and the rim at the same height.
+\draw[construction] (0,\zzV)--(F);
+\draw[construction] (P)--(2.15,0);
+\draw[construction] (P)--(C);
+\draw[draw=Ink,line width=.54pt] (-.07,\zzV)--(.07,\zzV);
+\draw[draw=Ink,line width=.54pt] (2.15,.07)--(2.15,-.07);
+\node[point dot] at (P) {};
+\node[above=3pt] at (P) {$P=(x',z)$};
+\node[point dot] at (F) {};
+\node[above left=2pt] at (F) {$x'_{\rm rim}(z,0)$};
+% Center line and the two semiaxes.
+\draw[draw=Ink,line width=.52pt] (O)--(C);
+\draw[radial] (C)--(T) node[midway,right=2pt] {$R$};
+\draw[radial] (C)--(E) node[midway,above=2pt] {$R/\gamma_v$};
+\node[point dot] at (C) {};
+\node[below left=1pt] at (C) {$C$};
+% Both the core and the left half-plane are in the Coulomb phase.
+\node at (-1.45,3.61) {$t'=0$};
+\node[align=center,text=Wall] at (-1.45,1.13) {Wall\\$x'=0$};
+\draw[draw=Wall,line width=.54pt] (-.82,1.13)--(-.05,1.13);
+\node[phase,text=Wall] at (-1.45,-1.07) {Coulomb\\phase};
+\node[phase,text=HLabel] at (2.72,-1.07) {Higgs phase};
+\node[phase,text=Wall] at (\hp,-1.43) {Vortex core\\[-1pt]{\normalfont\small Coulomb phase}};
+\draw[draw=Motion,line width=1.22pt,-{Stealth[length=6.9pt,width=5.2pt]}]
+  ({\hp+.50},3.43)--++(-2.12,0) node[midway,above=1pt,text=Motion] {$v$};
+% Distances from the wall to the nearest rim and to the center.
+\draw[extension] (N)--(\dpV,-2.58);
+\draw[extension] (0,-3.22)--(0,-3.96);
+\draw[extension] (\hp,-\RR)--(\hp,-3.96);
+\draw[dim] (0,-2.36)--(\dpV,-2.36) node[midway,fill=HPhase,inner xsep=5pt] {$d'$};
+\draw[dim] (0,-3.70)--(\hp,-3.70) node[midway,fill=white,inner xsep=5pt] {$h'$};
+\end{tikzpicture}
+\end{document}

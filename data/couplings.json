@@ -1,0 +1,173 @@
+[
+  {
+    "n": 512,
+    "e": 0.5,
+    "depth": 18.0,
+    "R_half": 160.31996529164644,
+    "constant_remainder": -4.548299844823077,
+    "magnetic_constant_remainder": -2.813402223568005,
+    "neutral_fraction": 0.33161600335492586
+  },
+  {
+    "n": 512,
+    "e": 0.5,
+    "depth": 24.0,
+    "R_half": 160.3199652916465,
+    "constant_remainder": -4.548299844823077,
+    "magnetic_constant_remainder": -2.813402223568147,
+    "neutral_fraction": 0.3316160033549257
+  },
+  {
+    "n": 2048,
+    "e": 0.5,
+    "depth": 18.0,
+    "R_half": 405.42642830342623,
+    "constant_remainder": -4.547067437614032,
+    "magnetic_constant_remainder": -2.8158916623362984,
+    "neutral_fraction": 0.33265275882261
+  },
+  {
+    "n": 2048,
+    "e": 0.5,
+    "depth": 24.0,
+    "R_half": 405.426428303426,
+    "constant_remainder": -4.547067437613805,
+    "magnetic_constant_remainder": -2.815891662335389,
+    "neutral_fraction": 0.3326527588226104
+  },
+  {
+    "n": 8192,
+    "e": 0.5,
+    "depth": 18.0,
+    "R_half": 1023.0524417057925,
+    "constant_remainder": -4.5465570557043975,
+    "magnetic_constant_remainder": -2.8168823478033573,
+    "neutral_fraction": 0.3330633935717248
+  },
+  {
+    "n": 8192,
+    "e": 0.5,
+    "depth": 24.0,
+    "R_half": 1023.052441705793,
+    "constant_remainder": -4.546557055705307,
+    "magnetic_constant_remainder": -2.816882347804494,
+    "neutral_fraction": 0.3330633935717246
+  },
+  {
+    "n": 512,
+    "e": 1.4142135623730951,
+    "depth": 18.0,
+    "R_half": 81.0892817351663,
+    "constant_remainder": -0.054728078257426205,
+    "magnetic_constant_remainder": -1.7271952814692355,
+    "neutral_fraction": 0.32883524342841297
+  },
+  {
+    "n": 512,
+    "e": 1.4142135623730951,
+    "depth": 24.0,
+    "R_half": 81.0892817351665,
+    "constant_remainder": -0.05472807825697146,
+    "magnetic_constant_remainder": -1.727195281469406,
+    "neutral_fraction": 0.32883524342841214
+  },
+  {
+    "n": 2048,
+    "e": 1.4142135623730951,
+    "depth": 18.0,
+    "R_half": 203.66750389202065,
+    "constant_remainder": -0.023225082590556667,
+    "magnetic_constant_remainder": -1.7666343437712726,
+    "neutral_fraction": 0.3314963208683864
+  },
+  {
+    "n": 2048,
+    "e": 1.4142135623730951,
+    "depth": 24.0,
+    "R_half": 203.6675038920206,
+    "constant_remainder": -0.023225082590556667,
+    "magnetic_constant_remainder": -1.7666343437710452,
+    "neutral_fraction": 0.3314963208683866
+  },
+  {
+    "n": 8192,
+    "e": 1.4142135623730951,
+    "depth": 18.0,
+    "R_half": 512.4917775639718,
+    "constant_remainder": -0.00951161286820934,
+    "magnetic_constant_remainder": -1.7850755032332017,
+    "neutral_fraction": 0.33259479140256093
+  },
+  {
+    "n": 8192,
+    "e": 1.4142135623730951,
+    "depth": 24.0,
+    "R_half": 512.4917775639722,
+    "constant_remainder": -0.009511612868664088,
+    "magnetic_constant_remainder": -1.7850755032344523,
+    "neutral_fraction": 0.3325947914025605
+  },
+  {
+    "n": 512,
+    "e": 2.0,
+    "depth": 18.0,
+    "R_half": 64.78737117918858,
+    "constant_remainder": 1.0776477258252726,
+    "magnetic_constant_remainder": -1.5434405147598795,
+    "neutral_fraction": 0.3270471040629243
+  },
+  {
+    "n": 512,
+    "e": 2.0,
+    "depth": 24.0,
+    "R_half": 64.7873711791895,
+    "constant_remainder": 1.0776477258269779,
+    "magnetic_constant_remainder": -1.5434405147610875,
+    "neutral_fraction": 0.3270471040629184
+  },
+  {
+    "n": 2048,
+    "e": 2.0,
+    "depth": 18.0,
+    "R_half": 162.10856203754372,
+    "constant_remainder": 1.1481344507494669,
+    "magnetic_constant_remainder": -1.618831950078004,
+    "neutral_fraction": 0.3307035803189943
+  },
+  {
+    "n": 2048,
+    "e": 2.0,
+    "depth": 24.0,
+    "R_half": 162.10856203754378,
+    "constant_remainder": 1.1481344507494669,
+    "magnetic_constant_remainder": -1.618831950078146,
+    "neutral_fraction": 0.3307035803189941
+  },
+  {
+    "n": 8192,
+    "e": 2.0,
+    "depth": 18.0,
+    "R_half": 407.23886374929003,
+    "constant_remainder": 1.181400781272714,
+    "magnetic_constant_remainder": -1.6590437226036556,
+    "neutral_fraction": 0.33226201055113586
+  },
+  {
+    "n": 8192,
+    "e": 2.0,
+    "depth": 24.0,
+    "R_half": 407.23886374929015,
+    "constant_remainder": 1.181400781272714,
+    "magnetic_constant_remainder": -1.6590437226037693,
+    "neutral_fraction": 0.3322620105511358
+  },
+  {
+    "n": 2048,
+    "e": 1.0,
+    "depth": 24.0,
+    "R_half": 256.07609902433046,
+    "constant_remainder": -1.3146659513267878,
+    "magnetic_constant_remainder": -1.974191690025748,
+    "neutral_fraction": 0.33205872987714324
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "time": 0.0,
+    "max_signed_window_flux": 50.00703219093621
+  },
+  {
+    "time": 2.0,
+    "max_signed_window_flux": 49.99926510105698
+  },
+  {
+    "time": 4.0,
+    "max_signed_window_flux": 49.928421231418085
+  },
+  {
+    "time": 6.0,
+    "max_signed_window_flux": 49.63617529620479
+  },
+  {
+    "time": 8.0,
+    "max_signed_window_flux": 48.879829705092305
+  },
+  {
+    "time": 10.0,
+    "max_signed_window_flux": 47.028546321735725
+  },
+  {
+    "time": 12.0,
+    "max_signed_window_flux": 41.53528244739056
+  },
+  {
+    "time": 14.0,
+    "max_signed_window_flux": 34.459976131211846
+  },
+  {
+    "time": 16.0,
+    "max_signed_window_flux": 27.319709602339284
+  },
+  {
+    "time": 18.0,
+    "max_signed_window_flux": 21.514854910369962
+  },
+  {
+    "time": 20.0,
+    "max_signed_window_flux": 19.222891461572065
+  },
+  {
+    "time": 22.0,
+    "max_signed_window_flux": 19.73655738591654
+  },
+  {
+    "time": 24.0,
+    "max_signed_window_flux": 20.014437431719134
+  },
+  {
+    "time": 26.0,
+    "max_signed_window_flux": 20.183960973912388
+  },
+  {
+    "time": 28.0,
+    "max_signed_window_flux": 20.147832490754737
+  }
+]

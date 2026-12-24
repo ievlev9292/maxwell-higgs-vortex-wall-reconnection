@@ -1,0 +1,31 @@
+{
+  "degree": 1,
+  "m": 1,
+  "g": 1,
+  "e": 1,
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "meshes": [
+    [
+      0.001,
+      18,
+      301,
+      1e-06
+    ],
+    [
+      0.0004,
+      24,
+      601,
+      2e-08
+    ]
+  ],
+  "node_count": 916,
+  "maximum_rms_residual": 1.9921410941478837e-08,
+  "half_height_radius": 1.2694318191565848,
+  "half_height_radius_check": 1.2694318457733542,
+  "max_two_solve_profile_difference": 1.275858974025823e-08,
+  "magnetic_over_potential": 0.9999998618214625,
+  "energy_over_two_pi": 0.9243640241028088,
+  "radial_flux_over_two_pi": 1.0,
+  "profile_sha256": "ce724ff89e123c732a862547672e6b50a6c9766db7be4dcf7c667cc58d186e71"
+}
